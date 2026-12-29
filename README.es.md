@@ -8,7 +8,7 @@
 
 Empezó como un ecualizador para unos Audio-Technica ATH-M30x y creció. Le dices **por dónde escuchas** y **cómo quieres que suene**, y él calcula la diferencia. También puede medir tus parlantes en tu habitación con un micrófono.
 
-> **Estado:** funciona y se usa a diario, pero en **un solo PC con Windows 11**. Instalarlo en otros equipos es lo menos probado. La interfaz, los comentarios del código y los documentos están en español. [Se agradece la ayuda](CONTRIBUTING.md#español).
+> **Estado:** funciona, pero es muy nuevo (diciembre de 2026) y solo ha corrido en **un PC con Windows 11**. Instalarlo en otros equipos es lo menos probado. La interfaz, los comentarios del código y los documentos están en español. [Se agradece la ayuda](CONTRIBUTING.md#español).
 
 ## Qué hace
 

@@ -8,7 +8,7 @@
 
 It started as an EQ for a pair of Audio-Technica ATH-M30x and grew into something more general. You tell it **what you are listening through** and **what you want it to sound like**, and it works out the difference. It can also measure your speakers in your room with a microphone.
 
-> **Status:** it works and is used daily, but on **one Windows 11 PC**. Installing on other hardware is the least tested part. The user interface, code comments and docs are in Spanish. [Help is welcome](CONTRIBUTING.md).
+> **Status:** it works, but it is very new (December 2026) and has only run on **one Windows 11 PC**. Installing on other hardware is the least tested part. The user interface, code comments and docs are in Spanish. [Help is welcome](CONTRIBUTING.md).
 
 ## What it does
 
