@@ -1,6 +1,6 @@
-# Ecualizador M30x
+# Ecualizador M30x: open-source system-wide equalizer for Windows
 
-**A system-wide parametric equalizer for Windows, built to be small enough to read: one audio filter, one window, no network, no telemetry, no plugins.**
+**A free parametric EQ for Windows 11 that shapes the sound of every program, for headphones and speakers. Built to be small enough to read: one audio filter, one window, no network, no telemetry, no plugins.**
 
 🌐 [Español](README.es.md)
 
@@ -9,6 +9,12 @@
 It started as an EQ for a pair of Audio-Technica ATH-M30x and grew into something more general. You tell it **what you are listening through** and **what you want it to sound like**, and it works out the difference. It can also measure your speakers in your room with a microphone.
 
 > **Status:** it works, but it is very new (December 2026) and has only run on **one Windows 11 PC**. Installing on other hardware is the least tested part. The user interface, code comments and docs are in Spanish. [Help is welcome](CONTRIBUTING.md).
+
+## Is it for you?
+
+**Good fit if you want** a parametric EQ for all of Windows whose code you can read, that corrects your headphones or speakers, measures your speakers in your room, and adds no virtual audio device, account or telemetry.
+
+**Choose something else if you want** a one-click signed installer, an English interface today, VST plugins, or years of testing on many sound cards. For most of those, [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) is the mature choice, and this project comes from it.
 
 ## What it does
 
@@ -159,6 +165,20 @@ The filter lowers the overall level by as much as the highest point of the curve
 - An equalizer changes tonal balance. It will not give small speakers deep bass, or headphones another model's noise cancelling or sense of space.
 - Factory signatures are approximations calculated from published measurements of other units, not of yours.
 - Measuring with a vocal microphone gives a guide, not laboratory accuracy. Only the Shure SM58 curve is included.
+
+## Questions
+
+**Does it work with Spotify, YouTube, browsers and games?** It works on everything that plays through the normal Windows audio engine. Programs in ASIO or exclusive mode bypass it.
+
+**Does it work with headphones other than the ATH-M30x?** Yes. Import their `ParametricEQ.txt` or measurement from AutoEq with *Añadir…*. The name is only where the project started.
+
+**Can it correct my speakers or my room?** It measures your speakers from several positions with a microphone and corrects their tonal balance. It does not fix echoes or fill cancellations, which no equalizer can.
+
+**Is it free?** Yes, free and open source under the GPL. No accounts, ads or paid version.
+
+**Does it add latency?** The filters are minimum-phase and run inside the Windows audio engine, so there is no extra buffering.
+
+**Is it safe?** You compile it yourself and it has no network code, but it needs a Windows protection turned off. Read [the security trade-off](#before-you-install-the-security-trade-off) first.
 
 ## Contributing
 

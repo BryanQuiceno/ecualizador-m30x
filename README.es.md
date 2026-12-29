@@ -1,6 +1,6 @@
-# Ecualizador M30x
+# Ecualizador M30x: ecualizador de código abierto para todo Windows
 
-**Un ecualizador paramétrico para todo Windows, lo bastante pequeño para poder leerlo entero: un filtro de audio, una ventana, sin red, sin telemetría y sin plugins.**
+**Un ecualizador paramétrico gratuito para Windows 11 que da forma al sonido de todos los programas, con auriculares y con parlantes. Lo bastante pequeño para poder leerlo entero: un filtro de audio, una ventana, sin red, sin telemetría y sin plugins.**
 
 🌐 [English](README.md)
 
@@ -9,6 +9,12 @@
 Empezó como un ecualizador para unos Audio-Technica ATH-M30x y creció. Le dices **por dónde escuchas** y **cómo quieres que suene**, y él calcula la diferencia. También puede medir tus parlantes en tu habitación con un micrófono.
 
 > **Estado:** funciona, pero es muy nuevo (diciembre de 2026) y solo ha corrido en **un PC con Windows 11**. Instalarlo en otros equipos es lo menos probado. La interfaz, los comentarios del código y los documentos están en español. [Se agradece la ayuda](CONTRIBUTING.md#español).
+
+## ¿Es para ti?
+
+**Te encaja si buscas** un ecualizador paramétrico para todo Windows cuyo código puedas leer, que corrija tus auriculares o parlantes, que mida los parlantes en tu habitación y que no añada dispositivos virtuales, cuentas ni telemetría.
+
+**Elige otra cosa si buscas** un instalador firmado de un clic, plugins VST o años de pruebas en muchas tarjetas de sonido. Para casi todo eso, la opción madura es [Equalizer APO](https://sourceforge.net/projects/equalizerapo/), del que viene este proyecto.
 
 ## Qué hace
 
@@ -151,6 +157,20 @@ El filtro baja el nivel general lo mismo que sube el punto más alto de la curva
 - Un ecualizador cambia el equilibrio de tonos. No da graves profundos a un parlante pequeño, ni la cancelación de ruido o la sensación de espacio de otros auriculares.
 - Las firmas de fábrica son aproximaciones calculadas con mediciones publicadas de otras unidades, no de la tuya.
 - Medir con un micrófono de voz orienta, pero no es un laboratorio. Solo viene la curva del Shure SM58.
+
+## Preguntas
+
+**¿Funciona con Spotify, YouTube, el navegador y los juegos?** Con todo lo que suena por el motor de audio normal de Windows. Los programas en modo ASIO o exclusivo se lo saltan.
+
+**¿Sirve con otros auriculares que no sean los ATH-M30x?** Sí. Importa su `ParametricEQ.txt` o su medición de AutoEq con «Añadir…». El nombre es solo por dónde empezó el proyecto.
+
+**¿Puede corregir mis parlantes o mi habitación?** Mide los parlantes desde varios puntos con un micrófono y corrige su equilibrio de tonos. No quita ecos ni rellena cancelaciones: eso no lo hace ningún ecualizador.
+
+**¿Es gratis?** Sí, gratuito y de código abierto con la GPL. Sin cuentas, anuncios ni versión de pago.
+
+**¿Añade retraso?** Los filtros son de fase mínima y trabajan dentro del motor de audio de Windows, así que no hay esperas añadidas.
+
+**¿Es seguro?** Lo compilas tú y no tiene código de red, pero necesita desactivar una protección de Windows. Lee antes [lo que cuesta en seguridad](#antes-de-instalar-lo-que-cuesta-en-seguridad).
 
 ## Colaborar
 
