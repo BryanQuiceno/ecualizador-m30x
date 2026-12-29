@@ -1,0 +1,46 @@
+<!-- La ventana de medir parlantes. Colores y estilos: los de tema.xaml (MONOFORGE), que pone el programa. -->
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{DynamicResource Bg0}" TextOptions.TextFormattingMode="Display" UseLayoutRounding="True" SnapsToDevicePixels="True">
+  <Grid Margin="28,24">
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <StackPanel>
+      <TextBlock x:Name="Titulo" FontSize="22"/>
+      <TextBlock x:Name="Explicacion" Foreground="{DynamicResource Fg2}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+    </StackPanel>
+
+    <StackPanel x:Name="PaginaPreparar" Grid.Row="1" Margin="0,18,0,0">
+      <StackPanel x:Name="Requisitos"/>
+      <TextBlock Text="MICRÓFONO" Style="{DynamicResource Etiqueta}" Margin="0,14,0,4"/>
+      <Border Style="{DynamicResource Panel}"><ScrollViewer MaxHeight="112" VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel x:Name="Microfonos"/></ScrollViewer></Border>
+      <TextBlock x:Name="RotuloNombre" Text="NOMBRE DE ESTOS PARLANTES" Style="{DynamicResource Etiqueta}" Margin="0,16,0,6"/>
+      <TextBox x:Name="Nombre" MaxLength="40" Width="280" HorizontalAlignment="Left" Text="Mis parlantes" AutomationProperties.LabeledBy="{Binding ElementName=RotuloNombre}"/>
+    </StackPanel>
+
+    <StackPanel x:Name="PaginaMicro" Grid.Row="1" Margin="0,28,0,0" Visibility="Collapsed">
+      <TextBlock x:Name="Orden" FontSize="17" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/>
+      <Border Style="{DynamicResource Panel}" Margin="0,18,0,0"><ContentControl x:Name="Aguja" Height="112" Margin="16,12" Focusable="False"/></Border>
+      <TextBlock Text="La perilla solo hace que el programa oiga mejor. No cambia el volumen de los parlantes ni la compensación."
+                 Foreground="{DynamicResource Fg2}" TextWrapping="Wrap" Margin="0,14,0,0"/>
+    </StackPanel>
+
+    <StackPanel x:Name="PaginaPunto" Grid.Row="1" Margin="0,28,0,0" Visibility="Collapsed">
+      <StackPanel x:Name="Marcas" Orientation="Horizontal"/>
+      <TextBlock x:Name="Sitio" FontSize="17" TextWrapping="Wrap" Margin="0,22,0,0"/>
+      <TextBlock Text="Apunta el micrófono a la mitad entre los dos parlantes. Suena primero el izquierdo y después el derecho; no hables ni te muevas mientras."
+                 Foreground="{DynamicResource Fg2}" TextWrapping="Wrap" Margin="0,8,0,0"/>
+    </StackPanel>
+
+    <Grid x:Name="PaginaResultado" Grid.Row="1" Margin="0,16,0,0" Visibility="Collapsed">
+      <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+      <Border Style="{DynamicResource Panel}"><ContentControl x:Name="Dibujo" Margin="14" Focusable="False"/></Border>
+      <TextBlock x:Name="Cifras" Grid.Row="1" TextWrapping="Wrap" LineHeight="20" Margin="0,12,0,0"/>
+    </Grid>
+
+    <TextBlock x:Name="Estado" Grid.Row="2" TextWrapping="Wrap" MinHeight="36" Margin="0,14,0,0" VerticalAlignment="Bottom" AutomationProperties.LiveSetting="Polite"/>
+    <DockPanel Grid.Row="3" LastChildFill="False" Margin="0,10,0,0">
+      <Button x:Name="Cerrar" Content="Cancelar"/>
+      <Button x:Name="Principal" DockPanel.Dock="Right" MinWidth="150" Background="{DynamicResource Fg1}" Foreground="{DynamicResource Bg0}" BorderBrush="{DynamicResource Fg1}"/>
+      <Button x:Name="Segundo" DockPanel.Dock="Right" Margin="0,0,8,0"/>
+    </DockPanel>
+  </Grid>
+</Grid>

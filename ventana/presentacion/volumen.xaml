@@ -1,0 +1,55 @@
+<!-- La ventana del volumen máximo limpio. Colores y estilos: los de tema.xaml (MONOFORGE), que pone el programa. -->
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{DynamicResource Bg0}" TextOptions.TextFormattingMode="Display" UseLayoutRounding="True" SnapsToDevicePixels="True">
+  <Grid Margin="28,24">
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <StackPanel>
+      <TextBlock x:Name="Titulo" FontSize="22"/>
+      <TextBlock x:Name="Explicacion" Foreground="{DynamicResource Fg2}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+    </StackPanel>
+
+    <StackPanel x:Name="PaginaPreparar" Grid.Row="1" Margin="0,18,0,0">
+      <StackPanel x:Name="Requisitos"/>
+      <TextBlock Text="MICRÓFONO" Style="{DynamicResource Etiqueta}" Margin="0,14,0,4"/>
+      <Border Style="{DynamicResource Panel}"><ScrollViewer MaxHeight="112" VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel x:Name="Microfonos"/></ScrollViewer></Border>
+    </StackPanel>
+
+    <StackPanel x:Name="PaginaCifra" Grid.Row="1" Margin="0,28,0,0" Visibility="Collapsed">
+      <Border Style="{DynamicResource Panel}">
+        <StackPanel Margin="20,18">
+          <TextBlock x:Name="Rotulo" Style="{DynamicResource Etiqueta}"/>
+          <TextBlock x:Name="Cifra" FontFamily="{DynamicResource Mono}" FontSize="44" Margin="0,6,0,0" AutomationProperties.LiveSetting="Polite"/>
+        </StackPanel>
+      </Border>
+      <TextBlock x:Name="Detalle" TextWrapping="Wrap" LineHeight="20" Margin="0,18,0,0"/>
+    </StackPanel>
+
+    <StackPanel x:Name="PaginaManual" Grid.Row="1" Margin="0,20,0,0" Visibility="Collapsed">
+      <Border Style="{DynamicResource Panel}">
+        <DockPanel Margin="20,18" LastChildFill="False">
+          <StackPanel>
+            <TextBlock Text="WINDOWS AL" Style="{DynamicResource Etiqueta}"/>
+            <TextBlock x:Name="Manual" FontFamily="{DynamicResource Mono}" FontSize="44" Margin="0,6,0,0" AutomationProperties.LiveSetting="Polite"/>
+          </StackPanel>
+          <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+            <Button x:Name="Menos5" Content="−5" MinWidth="52" AutomationProperties.Name="Bajar 5"/>
+            <Button x:Name="Menos1" Content="−1" MinWidth="52" Margin="8,0,0,0" AutomationProperties.Name="Bajar 1"/>
+            <Button x:Name="Mas1" Content="+1" MinWidth="52" Margin="8,0,0,0" AutomationProperties.Name="Subir 1"/>
+            <Button x:Name="Mas5" Content="+5" MinWidth="52" Margin="8,0,0,0" AutomationProperties.Name="Subir 5"/>
+          </StackPanel>
+        </DockPanel>
+      </Border>
+      <Button x:Name="Tono" HorizontalAlignment="Left" MinWidth="170" Margin="0,16,0,0"/>
+      <TextBlock Text="Pon tu música o toca el tono, que sube y baja. Un tono limpio suena liso. Si oyes un zumbido o un traqueteo, baja un poco y sujeta con la mano lo que haya en la mesa: si se calla, era eso y no el parlante."
+                 Foreground="{DynamicResource Fg2}" TextWrapping="Wrap" Margin="0,16,0,0"/>
+      <TextBlock x:Name="Marcado" TextWrapping="Wrap" LineHeight="20" Margin="0,16,0,0" AutomationProperties.LiveSetting="Polite"/>
+    </StackPanel>
+
+    <TextBlock x:Name="Estado" Grid.Row="2" TextWrapping="Wrap" MinHeight="36" Margin="0,14,0,0" VerticalAlignment="Bottom" AutomationProperties.LiveSetting="Polite"/>
+    <DockPanel Grid.Row="3" LastChildFill="False" Margin="0,10,0,0">
+      <Button x:Name="Cerrar" Content="Cancelar"/>
+      <Button x:Name="Principal" DockPanel.Dock="Right" MinWidth="150" Background="{DynamicResource Fg1}" Foreground="{DynamicResource Bg0}" BorderBrush="{DynamicResource Fg1}"/>
+      <Button x:Name="ConMicro" Content="Con el micrófono" DockPanel.Dock="Right" Margin="0,0,8,0"/>
+    </DockPanel>
+  </Grid>
+</Grid>

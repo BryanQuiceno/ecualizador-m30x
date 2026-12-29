@@ -1,0 +1,7 @@
+perfil=Bose QC Ultra
+activo=1
+graves=4.5
+cuerpo=2.5
+voces=-2.0
+detalle=6.0
+brillo=-4.0
