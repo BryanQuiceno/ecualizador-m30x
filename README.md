@@ -138,6 +138,7 @@ The filter lowers the overall level by as much as the highest point of the curve
 | `ventana/aplicacion/` | What you can do: edit, calibrate, find the clean volume |
 | `ventana/infraestructura/` | WASAPI, disk, registry and the bridge to the C++ DLL |
 | `ventana/presentacion/` | Windows, curve editor and tray icon |
+| `firmas/` | [Extra signatures](firmas/README.md) inspired by some speakers, to add from the window |
 | `instalador/` | Install, uninstall, list outputs, attach to another output |
 | `investigacion/` | Experiments behind some decisions. Not needed to build |
 | `docs/` | [Sound notes](docs/sonido.md), [signatures](docs/perfiles.md), [room measurement](docs/calibracion-de-sala.md) (Spanish) |
@@ -173,4 +174,4 @@ Headphone data comes from [AutoEq](https://github.com/jaakkopasanen/AutoEq) by J
 
 [GNU GPL, version 2](LICENSE) or, at your option, any later version. You may use, study, change and share it. If you distribute it, modified or not, you must provide the source code under the same license. It comes with **no warranty**.
 
-Product names belong to their owners and are used only to identify devices. This project is not affiliated with or endorsed by Audio-Technica, Bose, Focusrite, Harman, Shure or any other brand.
+Product names belong to their owners and are used only to identify devices. This project is not affiliated with or endorsed by Audio-Technica, Bose, Focusrite, Harman, Shure, Sonos or any other brand.

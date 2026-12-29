@@ -129,6 +129,8 @@ namespace Ecualizador
             string csv = "frequency,raw,target,error\n" + string.Concat(Firma.Hz.Select((f, i) => string.Format(CultureInfo.InvariantCulture, "{0:0.00},{1:0.00},{2:0.00},{3:0.00}\n", f, taller.ColorM30x[i] + 7, 7, taller.ColorM30x[i])));
             double[] leida = LectorDeFirmas.Leer(csv, taller.Curva, out pega), sinError = LectorDeFirmas.Leer(csv.Replace("error", "otra"), taller.Curva, out pega);
             Comprobar(media(leida, taller.ColorM30x) < 0.02 && media(sinError, taller.ColorM30x) < 0.02, "lee una medición de AutoEq, con error o con objetivo");
+            string[] extra = Directory.GetFiles("firmas", "*.csv");
+            Comprobar(extra.Length >= 4 && extra.All(f => LectorDeFirmas.Leer(File.ReadAllText(f), taller.Curva, out pega) != null), "se pueden añadir todas las firmas de la carpeta firmas");
             Comprobar(LectorDeFirmas.Leer("frequency,raw\n20,1\n", taller.Curva, out pega) == null && pega.Contains("objetivo") && LectorDeFirmas.Leer("hola\nadios", taller.Curva, out pega) == null && LectorDeFirmas.Leer("", taller.Curva, out pega) == null, "rechaza una medición sin objetivo y dice qué usar");
             double[] desdeEq = LectorDeFirmas.Leer("Filter 1: ON PK Fc 1000 Hz Gain -6 dB Q 1", taller.Curva, out pega);
             Comprobar(Math.Abs(desdeEq.Max() - 6) < 0.1, "de un ParametricEQ sale la firma del auricular, no su corrección");

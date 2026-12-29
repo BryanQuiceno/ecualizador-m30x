@@ -130,6 +130,7 @@ El filtro baja el nivel general lo mismo que sube el punto más alto de la curva
 | `ventana/aplicacion/` | Lo que se puede hacer: editar, calibrar, buscar el volumen limpio |
 | `ventana/infraestructura/` | WASAPI, disco, registro y el puente con la DLL de C++ |
 | `ventana/presentacion/` | Ventanas, editor de la curva e icono junto al reloj |
+| `firmas/` | [Firmas adicionales](firmas/README.md) inspiradas en algunos parlantes, para añadirlas desde la ventana |
 | `instalador/` | Instalar, desinstalar, ver las salidas y ponerlo en otra |
 | `investigacion/` | Experimentos detrás de algunas decisiones. No hacen falta para compilar |
 | `docs/` | [Sonido](docs/sonido.md), [firmas](docs/perfiles.md) y [medición de la sala](docs/calibracion-de-sala.md) |
@@ -165,4 +166,4 @@ Los datos de auriculares vienen de [AutoEq](https://github.com/jaakkopasanen/Aut
 
 [GNU GPL, versión 2](LICENSE) o, si lo prefieres, cualquier versión posterior. Puedes usarlo, estudiarlo, cambiarlo y compartirlo. Si lo distribuyes, modificado o no, tienes que ofrecer el código fuente con la misma licencia. Va **sin ninguna garantía**.
 
-Los nombres de productos son de sus dueños y solo se usan para identificar aparatos. Este proyecto no está afiliado ni respaldado por Audio-Technica, Bose, Focusrite, Harman, Shure ni ninguna otra marca.
+Los nombres de productos son de sus dueños y solo se usan para identificar aparatos. Este proyecto no está afiliado ni respaldado por Audio-Technica, Bose, Focusrite, Harman, Shure, Sonos ni ninguna otra marca.
